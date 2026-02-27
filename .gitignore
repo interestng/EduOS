@@ -1,0 +1,28 @@
+# Build Artifacts
+*.o
+*.bin
+*.img
+*.elf
+*.iso
+
+# Logs
+*.log
+*.txt
+!CMakeLists.txt
+!README.txt
+
+# Tools / Binaries built locally
+tools/
+
+# Editor/OS Specific
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+
+# VM specific
+*.vdi
+*.vmdk
